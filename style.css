@@ -185,3 +185,83 @@ blockquote { border-left: 4px solid white; padding-left: 15px; margin-top: 15px;
 .bottom-right-1 { bottom: 50px; right: 15px; width: 25px; height: 25px; }
 .bottom-right-2 { bottom: 15px; right: 50px; width: 15px; height: 15px; }
 .bottom-right-3 { bottom: 15px; right: 15px; width: 40px; height: 40px; }
+
+/* --- Mobile & Vertical Screen Optimizations --- */
+@media screen and (max-width: 768px) {
+    body {
+        /* Allow page to scroll naturally on vertical orientations */
+        overflow-y: auto; 
+        height: auto;
+        padding: 40px 15px; /* Added padding to give the layout room from screen edges */
+    }
+
+    .main-container {
+        /* Stack components vertically */
+        flex-direction: column; 
+        width: 100%; /* Spans full safe width */
+        height: auto; 
+        min-height: 75vh;
+        padding: 20px;
+        margin-top: 20px; /* Pushes the box away from top decorative elements */
+    }
+
+    .sidebar {
+        width: 100%; 
+        border-right: none; 
+        border-bottom: 3px solid #ffffff; /* Swapped vertical line for a clean separator */
+        padding-right: 0;
+        padding-bottom: 25px;
+        margin-bottom: 25px;
+    }
+
+    .index-title {
+        font-size: 2rem;
+    }
+
+    .menu-toggle:checked ~ .content {
+        max-height: 180px; 
+    }
+
+    .content-area {
+        width: 100%; 
+        padding-left: 0;
+        padding-top: 10px;
+    }
+
+    .page-content {
+        /* Absolute layout override so texts push layout container boxes down dynamically */
+        position: relative; 
+        top: 0;
+        left: 0;
+        right: 0;
+        padding-bottom: 10px;
+    }
+
+    .page-content h2, .default-page h2 {
+        font-size: 2rem;
+    }
+
+    .page-content p, .default-page p {
+        font-size: 1.1rem;
+    }
+
+    /* --- Smart Corner Square Repositioning --- */
+    .square {
+        border-width: 2px; /* Thinner border accents to match smaller viewports */
+    }
+
+    /* Tweak absolute values so they float cleanly outside or right on the padding boundaries */
+    .top-left-1 { top: 10px; left: 10px; }
+    .top-left-2 { top: 10px; left: 40px; }
+    .top-left-3 { top: 40px; left: 10px; }
+
+    .top-right-1 { top: 10px; right: 40px; }
+    .top-right-2 { top: 10px; right: 10px; }
+    .top-right-3 { top: 40px; right: 10px; }
+
+    /* Pull bottom squares out of the scrolling layout flow completely */
+    .bottom-left-1, .bottom-left-2, .bottom-left-3,
+    .bottom-right-1, .bottom-right-2, .bottom-right-3 {
+        display: none; /* Safely hides bottom accents on small screens to prevent messy collisions */
+    }
+}

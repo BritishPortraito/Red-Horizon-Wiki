@@ -23,8 +23,8 @@
                     <input type="checkbox" id="toggle-controls" class="menu-toggle" checked>
                     <label for="toggle-controls" class="collapsible">Controls</label>
                     <div class="content">
-                        <a href="#controls" class="nav-link">Controls</a>
-                        <a href="#combos" class="nav-link">Combos</a>
+                        <a href="#controls" class="nav-link">Basic Controls</a>
+                        <a href="#combos" class="nav-link">Combat Combos</a>
                     </div>
                 </div>
 
@@ -32,7 +32,7 @@
                     <input type="checkbox" id="toggle-main" class="menu-toggle">
                     <label for="toggle-main" class="collapsible">Main Quests</label>
                     <div class="content">
-                        <a href="#mission-1" class="nav-link">Mission 1</a>
+                        <a href="#mission-1" class="nav-link">Tutorial Mission</a>
                         <a href="#mission-2" class="nav-link">Mission 2</a>
                         <a href="#mission-3" class="nav-link">Mission 3</a>
                         <a href="#mission-4" class="nav-link">Mission 4</a>
@@ -94,29 +94,44 @@
             </div>
 
             <div id="controls" class="page-content">
-                <h2>System Controls</h2>
+                <h2>Basic Controls</h2>
                 <hr>
-                <p>Configure your standard baseline mapping input details here.</p>
+                <p>The controls will be presented to you as you progress through the game.
+                    If you forget a control at any time, you can find it in the keybinds menu (Settings > Controls Keybinds)
+                    at any time. The default control configuration is listed below as well.
+                </p>
                 <ul>
-                    <li><strong>[W, A, S, D]</strong> — Character Grid Translation.</li>
-                    <li><strong>[Spacebar]</strong> — Upward Vector Acceleration / Jump.</li>
-                    <li><strong>[E]</strong> — Object Matrix Interaction Trigger.</li>
+                    <li><strong>Character movement</strong> — The character can be moved
+                    with the WASD keys by default. You can sprint by holding down the Shift key,
+                    and you can roll by pressing space.</li>
+                    
+                    <br>
+
+                    <li><strong>Attacks</strong> — A ranged attack can be performed with the middle mouse (scroll wheel) button.
+                    light attack is performed by pressing the left mouse button. A heavy attack is bound to the right mouse button. Different order
+                    combinations of these keys will perform special attacks, called Combos, and these
+                    can be found in the Combos section in the sidebar.</li>
+
+                    <br>
+                    
+                    <li><strong>Interaction</strong> — By default, you can interact with items by pressing the
+                    E key. This includes harvesting, NPC interactions, item interactions and similar.</li>
                 </ul>
             </div>
 
             <div id="combos" class="page-content">
                 <h2>Combat Combos</h2>
                 <hr>
-                <p>Chain sequences together to generate enhanced output damage matrices:</p>
+                <p>Chain sequences together to perform special attacks:</p>
                 <blockquote>
-                    <strong>The Alpha String:</strong> Light Strike → Light Strike → Heavy Strike <br>
-                    <em>Result: Block Breaker stagger framework status.</em>
+                    <strong>Critical Knockback:</strong> Light Attack → Light Attack → Heavy Attack <br>
+                    <em>Result: Pushes the enemy away from you. Knockback distance varies per weapon.</em>
                 </blockquote>
             </div>
 
             <div id="mission-1" class="page-content">
-                <h2>Mission 1: The First Step</h2><hr>
-                <p>Primary objectives track logs: Secure target operational facility perimeter coordinates.</p>
+                <h2>Tutorial Mission</h2><hr>
+                <p>This mission guides you through the basics of the game. </p>
             </div>
             <div id="mission-2" class="page-content">
                 <h2>Mission 2: Infiltration</h2><hr>
@@ -125,6 +140,10 @@
             <div id="mission-3" class="page-content">
                 <h2>Mission 3: Extraction</h2><hr>
                 <p>Primary objectives track logs: Secure safe passage routes for critical items.</p>
+            </div>
+            <div id="mission-4" class="page-content">
+                <h2>Mission 4</h2><hr>
+                <p>This mission guides you through the basics of the game. </p>
             </div>
 
             <div id="side-1" class="page-content">
